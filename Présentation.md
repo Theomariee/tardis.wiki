@@ -21,7 +21,7 @@ L'application, en cours de développement, repose sur le framework [PHP/Symfony 
 - [x] Initialisation du framework
 - [x] Modélisation de la base de données
 - [x] Création des entités/relations
-- [ ] Templating du squelette de l'application **(en cours)**
-- [ ] Templating page de connexion
-- [ ] Templating du dashboard (statistiques et notifications)
+- [x] Templating du squelette de l'application
+- [ ] Templating du dashboard (statistiques et notifications) **(en cours)**
+- [ ] Templating page de connexion 
 - [ ] ...
