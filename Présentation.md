@@ -1,4 +1,4 @@
-# Projet de consultation centralisée des notes d'un étudiant
+# Projet de consultation centralisée des notes d'un élève-ingénieur de l'ESIR
 
 ```
 Cette application n'est pas en partenariat avec l'ESIR 
