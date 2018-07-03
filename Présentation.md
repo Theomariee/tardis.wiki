@@ -8,3 +8,12 @@ Elle répond à un constat simple : il n'existe aucun service permettant à chaq
 
 ## Comment ?
 Afin de palier à ces problèmes, il s'agira de permettre un aperçu global des notes d'un étudiant à l'aide de l'alimentation de la base de données par un import des fichiers déposés dans les espaces _Moodle_. Cet outil proposera également un moyen, pour tout élève, d'être notifié de l'ajout d'une ou plusieurs notes dans un module le concernant.
+
+## Technologies utilisées
+L'application, en cours de développement, repose sur le framework PHP/Symfony 4 pour le côté Backend et sur l'utilisation de Bootstrap 4, jQuery, JavaScript et Ajax pour le Frontend.
+
+## Avancement du projet
+[x] Initialisation du framework
+[x] Modélisation de la base de données
+[x] Création des entités/relations
+[ ] Templating du squelette de l'application (en cours)
