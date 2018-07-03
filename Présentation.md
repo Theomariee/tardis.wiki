@@ -1,9 +1,7 @@
 # Projet de consultation centralisée des notes d'un étudiant
 
-```
-Cette application n'est pas en partenariat avec l'ESIR 
-et relève d'une initiative personnelle
-```
+> Cette application n'est pas en partenariat avec l'ESIR 
+> et relève d'une initiative personnelle
 
 ## Quoi ?
 Le but de cette application Web est de fournir un espace de consultation global des notes publiées sur l'espace d'apprentissage _Moodle_.
