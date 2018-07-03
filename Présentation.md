@@ -1,7 +1,8 @@
 # Projet de consultation centralisée des notes d'un étudiant
 
 ```
-Cette application n'est pas en partenariat avec l'ESIR et relève d'une initiative personnelle
+Cette application n'est pas en partenariat avec l'ESIR 
+et relève d'une initiative personnelle
 ```
 
 ## Quoi ?
