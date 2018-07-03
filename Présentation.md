@@ -13,7 +13,7 @@ Afin de palier à ces problèmes, il s'agira de permettre un aperçu global des 
 L'application, en cours de développement, repose sur le framework PHP/Symfony 4 pour le côté Backend et sur l'utilisation de Bootstrap 4, jQuery, JavaScript et Ajax pour le Frontend.
 
 ## Avancement du projet
-[x] Initialisation du framework
-[x] Modélisation de la base de données
-[x] Création des entités/relations
-[ ] Templating du squelette de l'application (en cours)
+- [x] Initialisation du framework
+- [x] Modélisation de la base de données
+- [x] Création des entités/relations
+- [ ] Templating du squelette de l'application (en cours)
