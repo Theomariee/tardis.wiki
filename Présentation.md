@@ -1,3 +1,5 @@
+# notesesir
+
 # Projet de consultation centralisée des notes d'un élève-ingénieur de l'ESIR
 
 ```
@@ -25,5 +27,5 @@ L'application, en cours de développement, repose sur le framework [PHP/Symfony 
 - [x] Templating page de connexion et inscription
 - [x] Templating du dashboard (statistiques et notifications)
 - [x] Implémentation de la connexion et de l'inscription
-- [x] Implémentation du dashboard  **(en cours)**
+- [ ] Implémentation du dashboard  **(en cours)**
 - [ ] ...
